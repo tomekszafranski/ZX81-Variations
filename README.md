@@ -16,6 +16,8 @@ This is clone of ZX-81 with 16KB of RAM, no TV modulator and no edge connector. 
 
 This is a replica of ZX-81 Issue One, expanded with 16KB of RAM with modern voltage regulator. 
 
+<img width="1440" height="1026" alt="Zrzut ekranu 2026-10-26 153318" src="https://github.com/user-attachments/assets/8060c461-f213-4188-bdf7-656450bcb513" />
+
 Have fun!
 
 Tomek
