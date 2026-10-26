@@ -8,7 +8,7 @@ Please find below two ZX-81 machine projects.
 
 ## Project 1 - ZX-81 Mini
 
-This is clone of ZX-81 with 16KB of RAM, no TV modulator and no edge connector. It allows you to play with machine. Can be used with original keyboard or with [ZX Keyboard Adapter](https://github.com/tomekszafranski/ZX-Keyboard-Adapter). It works with 210 type ULA and vLA81 and moder EEPROM.
+This is clone of ZX-81 with 16KB of RAM, no TV modulator and no edge connector. It allows you to play with machine. It is supposed to be used with [ZX Keyboard Adapter](https://github.com/tomekszafranski/ZX-Keyboard-Adapter). It works with 210 type ULA and vLA81 and moder EEPROM.
 
 <img width="1273" height="1201" alt="ZX81-Mini" src="https://github.com/user-attachments/assets/23bfcade-4ef3-4c09-bb66-48047e2ac5fb" />
 
