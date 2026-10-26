@@ -8,6 +8,6 @@ I'm a big fan of Sinclair ZX Spectrum 48K computer from 1982. But its success wo
 
 This is clone of ZX-81 with 16KB of RAM, no TV modulator and no edge connector. It allows you to play with machine. Can be used with [ZX Keyboard Adapter](https://github.com/tomekszafranski/ZX-Keyboard-Adapter)
 
-## Project 2 - ZX-81 Issue 1
+## Project 2 - ZX-81 Issue One clone
 
 This is a clone of ZX-81 Issue One, expanded with 16KB of RAM. modern voltage regulator 
