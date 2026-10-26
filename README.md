@@ -15,3 +15,12 @@ This is clone of ZX-81 with 16KB of RAM, no TV modulator and no edge connector. 
 ## Project 2 - ZX-81 Issue One clone
 
 This is a replica of ZX-81 Issue One, expanded with 16KB of RAM with modern voltage regulator. 
+
+Have fun!
+
+Tomek
+
+> [!NOTE]
+> **Disclaimer**: This is my project that I’ve built and it works for me. You can do it as well but remember, you’re responsible for your own doings and the consequences, not me.
+>
+> **Licensed under**: CERN Open Hardware Licence Version 2 - Strongly Reciprocal. Read [CERN-OHL-S](https://ohwr.org/cern_ohl_s_v2.txt)
