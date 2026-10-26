@@ -1,17 +1,11 @@
 # ZX81-Essentials
-Modern version of ZX81 computer
 
-I'm a big fan of Sinclair ZX Spectrum. But it would not be possible without its predecessor Sinclair ZX-81
+I'm a big fan of Sinclair ZX Spectrum 48K computer from 1982. But its success would not be possible without its predecessor Sinclair ZX-81. It had only four chips: Z80 CPU, ULA, 1KB of RAM and 8KB ROM. and its capabilities were limited compared to its rivals (VIC-20) and to the upcoming wave of 8-bit home computers that were introduced a year or two later. Also had terrible foil keyboard. The only advantage was the low price that allowed selling 1.5 million machines in Europe and USA (Timex Sinclair 1000 with 2KB RAM) getting many people into computer hobby, business or carrier.
 
-ZX 81 had only four chips: Z80 CPU, ULA, 1KB/2KB of RAM and 8KB ROM. Its capabilities were limited compared to main wave of 8-bit home computers (Sinclair ZX Specturm, Commodore 64 and Atari 800XL) that were introduced a year or two later. And it had terrible foil keyboard. The only advantage was the price 50 pounds. And the sold 1,5 million machines in Europe and USA (Timex Sinclair 1000). This machine got many people interested in computing and started many carrier. 
+Project 1 - ZX-81 Mini
 
-Games in ZX-81 were very limited (poor graphic, no colour and no sound) but there was BASIC of course.
+This is clone of ZX-81 with 16KB of RAM, no TV modulator and no edge connector. It allows you to play with machine. Can be used with [Keyboard adapter]()
 
-Variant Mini
+Project 2 - ZX-81 Issue 1
 
-This is clone of ZX-81 with 16KB of RAM, no TV modulator and no edge connector. It allows you to play with machine.
-Can be used with Keyboard adapter
-
-Variant Two
-
-This is a clone of ZX-81 with 16KB of RAM, modern voltage regulator 
+This is a clone of ZX-81 Issue One, expanded with 16KB of RAM. modern voltage regulator 
