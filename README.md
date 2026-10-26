@@ -6,7 +6,7 @@ I'm a big fan of Sinclair ZX Spectrum 48K computer from 1982. But its success wo
 
 ## Project 1 - ZX-81 Mini
 
-This is clone of ZX-81 with 16KB of RAM, no TV modulator and no edge connector. It allows you to play with machine. Can be used with [Keyboard adapter]()
+This is clone of ZX-81 with 16KB of RAM, no TV modulator and no edge connector. It allows you to play with machine. Can be used with [ZX Keyboard Adapter](https://github.com/tomekszafranski/ZX-Keyboard-Adapter)
 
 ## Project 2 - ZX-81 Issue 1
 
