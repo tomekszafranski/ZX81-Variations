@@ -14,7 +14,7 @@ This is clone of ZX-81 with 16KB of RAM, no TV modulator and no edge connector. 
 
 ## Project 2 - ZX-81 Issue One replica
 
-This is a replica of ZX-81 Issue One, expanded with 16KB of RAM, EEPROM in place of ROM, with modern voltage regulator and simple video mod in place of TV modulator.
+This is a replica of ZX-81 Issue One but expanded with 16KB of RAM, EEPROM in place of ROM, with modern voltage regulator and simple video mod in place of TV modulator.
 
 <img width="1440" height="1026" alt="Zrzut ekranu 2026-10-26 153318" src="https://github.com/user-attachments/assets/8060c461-f213-4188-bdf7-656450bcb513" />
 
