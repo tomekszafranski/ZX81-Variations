@@ -4,7 +4,7 @@
 
 I'm a big fan of Sinclair ZX Spectrum 48K computer from 1982. But its success would not be possible without its predecessor Sinclair ZX-81. It had only four chips: Z80 CPU, ULA, 1KB of RAM and 8KB ROM and its capabilities were limited compared to its rivals and to the upcoming wave of home computers that were introduced a year or two later. It also had terrible flat keyboard. The only advantage was low price that allowed selling 1.5 million units in Europe and USA (Timex Sinclair 1000 with 2KB RAM), getting many people into computer hobby, business or carrier.
 
-Please find below two ZX-81 machine projects. 
+Please find below two ZX-81 projects. 
 
 ## Project 1 - ZX-81 Mini
 
