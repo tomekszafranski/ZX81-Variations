@@ -18,6 +18,9 @@ This is clone of ZX81 with design of Issue One but with 16KB of RAM, no TV modul
 
 <img width="1273" height="1201" alt="ZX81-Mini" src="https://github.com/user-attachments/assets/23bfcade-4ef3-4c09-bb66-48047e2ac5fb" />
 
+## Project 3 - ZX81 Extension board
+
+This is extension board that follows RC2014 standard. It makes prototyping work easier.
 Have fun!
 
 Tomek
