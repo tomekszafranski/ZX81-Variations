@@ -2,19 +2,19 @@
 
 ## Introduction
 
-I'm a big fan of Sinclair ZX Spectrum 48K computer from 1982. But its success would not be possible without its predecessor Sinclair ZX-81. It had only four chips: Z80 CPU, ULA, 1KB of RAM and 8KB ROM and its capabilities were limited compared to its rivals and to the upcoming wave of home computers that were introduced a year or two later. It also had terrible flat keyboard. The only advantage was low price but that allowed 1.5 million units to be sold in Europe and USA (Timex Sinclair 1000 with 2KB RAM), getting many people into computer hobby, business or carrier.
+I'm a big fan of Sinclair ZX Spectrum 48K computer from 1982. But its success would not be possible without its predecessor Sinclair ZX81. It had only four chips: Z80 CPU, ULA, 1KB of RAM and 8KB ROM and its capabilities were limited compared to its competitors and to the upcoming wave of home computers that were introduced a year or two later. It also had terrible flat keyboard. The only advantage was low price but that allowed 1.5 million units to be sold in Europe and USA (Timex Sinclair 1000 with 2KB RAM), getting many people into computer hobby, business or carrier.
 
-Please find below two ZX-81 projects. 
+Please find below three ZX81 projects. 
 
-## Project 1 - ZX-81 Issue One replica
+## Project 1 - ZX81 Issue One replica
 
-This is replica of ZX-81 Issue One with some changes: 16KB of RAM, EEPROM in place of ROM, modern voltage regulator, simple video mod in place of TV modulator and DC barrel connector in place of 3.5mm jack. Fits original case and works with original keyboard.
+This is replica of ZX81 Issue One with some changes: 16KB of RAM, EEPROM in place of ROM, modern voltage regulator, simple video mod in place of TV modulator and DC barrel connector in place of 3.5mm jack. Fits original case and works with original keyboard.
 
 <img width="1440" height="1026" alt="Zrzut ekranu 2026-10-26 153318" src="https://github.com/user-attachments/assets/8060c461-f213-4188-bdf7-656450bcb513" />
 
-## Project 2 - ZX-81 Mini
+## Project 2 - ZX81 Mini
 
-This is clone of ZX-81 with design of Issue One but with 16KB of RAM, no TV modulator and no edge connector. It allows you to play with machine. It is supposed to be used with [ZX Keyboard Adapter](https://github.com/tomekszafranski/ZX-Keyboard-Adapter). Tested with 210E type ULA and vLA81 replacement and modern W27C512 EEPROM.
+This is clone of ZX81 with design of Issue One but with 16KB of RAM, no TV modulator and no edge connector. It allows you to play with machine. It is supposed to be used with [ZX Keyboard Adapter](https://github.com/tomekszafranski/ZX-Keyboard-Adapter). Tested with 210E type ULA and vLA81 replacement and modern W27C512 EEPROM.
 
 <img width="1273" height="1201" alt="ZX81-Mini" src="https://github.com/user-attachments/assets/23bfcade-4ef3-4c09-bb66-48047e2ac5fb" />
 
