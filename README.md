@@ -8,7 +8,7 @@ Please find below three ZX81 related projects.
 
 ## Project 1 - ZX81 Issue One replica
 
-This is replica of ZX81 Issue One with some changes: 16KB of RAM, EEPROM in place of ROM, modern voltage regulator, series of resistors changes to network ones, simple video mod in place of TV modulator and DC barrel connector in place of 3.5mm jack. All components have original reference and value. Fits original case and works with original keyboard.
+This is replica of ZX81 Issue One with some changes: 16KB of RAM, EEPROM in place of ROM, modern voltage regulator, series of bus resistors changed to network ones, simple video mod in place of TV modulator and DC barrel connector in place of 3.5mm jack. All components have original reference and value. Fits original case and works with original keyboard.
 
 <img width="1440" height="1026" alt="Zrzut ekranu 2026-10-26 153318" src="https://github.com/user-attachments/assets/8060c461-f213-4188-bdf7-656450bcb513" />
 
