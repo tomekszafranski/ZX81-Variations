@@ -14,7 +14,7 @@ This is replica of ZX81 Issue One with some changes: 16KB of RAM, EEPROM in plac
 
 ## Project 2 - ZX81 Mini
 
-This is clone of ZX81 with design of Issue One but with 16KB of RAM, no TV modulator and no edge connector. It allows you to play with machine. It is supposed to be used with [ZX Keyboard Adapter](https://github.com/tomekszafranski/ZX-Keyboard-Adapter). Tested with 210E type ULA and vLA81 replacement and modern W27C512 EEPROM.
+This is clone of ZX81 Issue One but with 16KB of RAM, no TV modulator and no edge connector. It allows you to play with machine. It is supposed to be used with [ZX Keyboard Adapter](https://github.com/tomekszafranski/ZX-Keyboard-Adapter). Tested with 210E type ULA and vLA81 replacement and "modern" W27C512 EEPROM.
 
 <img width="1273" height="1201" alt="ZX81-Mini" src="https://github.com/user-attachments/assets/23bfcade-4ef3-4c09-bb66-48047e2ac5fb" />
 
