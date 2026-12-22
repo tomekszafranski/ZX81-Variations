@@ -20,10 +20,9 @@ This is clone of ZX81 Issue One but with 16KB of RAM, no TV modulator and no edg
 
 ## Project 3 - ZX81 Extension backplane
 
-This is extension board that follows RC2014 standard. It makes prototyping work easier.
+This is extension board for ZX81, compatible with RC2014TM standard. It makes prototyping work much easier.
 
 <img width="1014" height="796" alt="Zrzut ekranu 2026-12-20 222844" src="https://github.com/user-attachments/assets/2e8918e7-0304-4eb2-b95a-8c202cac377a" />
-
 
 Have fun!
 
