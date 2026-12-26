@@ -6,7 +6,7 @@ I'm a big fan of Sinclair ZX Spectrum 48K computer. But its success would not be
 
 Please find below three ZX81 related projects. 
 
-## Project 1 - ZX81 Issue One replica
+## Project 1 - ZX81 Essentials - Issue One replica
 
 This is replica of ZX81 Issue One with some changes: 16KB of RAM, EEPROM in place of ROM, modern voltage regulator, series of bus resistors changed to network ones, reset connector, simple video mod in place of TV modulator and DC barrel connector in place of 3.5mm jack. All components have original reference and value. Fits original case and works with original keyboard. Tested with 210E type ULA and vLA81 replacement.
 
