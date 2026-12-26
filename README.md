@@ -10,7 +10,7 @@ Please find below three ZX81 related projects.
 
 This is replica of ZX81 Issue One with some changes: 16KB of RAM, EEPROM in place of ROM, modern voltage regulator, series of bus resistors changed to network ones, reset connector, simple video mod in place of TV modulator and DC barrel connector in place of 3.5mm jack. All components have original reference and value. Fits original case and works with original keyboard. Tested with 210E type ULA and vLA81 replacement.
 
-<img width="1440" height="1026" alt="Zrzut ekranu 2026-10-26 153318" src="https://github.com/user-attachments/assets/8060c461-f213-4188-bdf7-656450bcb513" />
+<img width="1442" height="998" alt="ZX81-Essentials_board" src="https://github.com/user-attachments/assets/974b21b2-8195-4f74-a742-8f02421fd045" />
 
 ## Project 2 - ZX81 Mini
 
