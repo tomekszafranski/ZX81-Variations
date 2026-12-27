@@ -18,7 +18,7 @@ This is clone of ZX81 Issue One similar to one above but without edge connector 
 
 <img width="1273" height="1201" alt="ZX81-Mini" src="https://github.com/user-attachments/assets/23bfcade-4ef3-4c09-bb66-48047e2ac5fb" />
 
-## Project 3 - ZX81 Extension backplane
+## Project 3 - ZX81 Extension Backplane
 
 This is extension backplane for ZX81, compatible with RC2014<sup>TM</sup> standard. It makes prototyping work much easier. Can be powered from edge connector or external 5V DC. ZX81 specific signal can be routed to user defined pins (36-40). Also equipped with pass-through edge connector.
 
