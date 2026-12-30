@@ -12,6 +12,8 @@ This is replica of ZX81 Issue One with some changes: 16KB of RAM, EEPROM in plac
 
 <img width="1442" height="998" alt="ZX81-Essentials_board" src="https://github.com/user-attachments/assets/974b21b2-8195-4f74-a742-8f02421fd045" />
 
+<img width="1914" height="1342" alt="ZX81-Essentials_photo" src="https://github.com/user-attachments/assets/00be8694-dead-40de-97aa-fc322ef94c40" />
+
 ## Project 2 - ZX81 Mini
 
 This is clone of ZX81 Issue One similar to one above but without edge connector and place for big video mod. It allows you to play with machine. It is supposed to be used with [ZX Keyboard Adapter](https://github.com/tomekszafranski/ZX-Keyboard-Adapter).
