@@ -28,6 +28,10 @@ This is extension backplane for ZX81, compatible with RC2014<sup>TM</sup> standa
 
 <img width="1014" height="796" alt="Zrzut ekranu 2026-12-20 222844" src="https://github.com/user-attachments/assets/2e8918e7-0304-4eb2-b95a-8c202cac377a" />
 
+Assembled board
+
+<img width="1920" height="1657" alt="ZX81-Backplane_photo" src="https://github.com/user-attachments/assets/5c66af9a-aea6-40e8-a450-f7ef5511a2a3" />
+
 Have fun!
 
 Tomek
